@@ -65,14 +65,6 @@ function startScramble(){
 }
 
 /* ══════════════════════════════════════
-   MARQUEE
-══════════════════════════════════════ */
-const items=['BUT Informatique','Développeur Web','Python · Java · PHP','Solutions Logicielles','Passionné de Code','Git · Docker · Linux','Projets Ambitieux','2024 — 2027'];
-const mi=document.getElementById('marquee-inner');
-const row=items.map(t=>`<span class="marquee-item">${t}<span class="marquee-dot"></span></span>`).join('');
-mi.innerHTML=row+row+row;
-
-/* ══════════════════════════════════════
    SCROLL REVEAL
 ══════════════════════════════════════ */
 const ro=new IntersectionObserver(entries=>{
